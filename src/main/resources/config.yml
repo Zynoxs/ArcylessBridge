@@ -1,0 +1,10 @@
+protocol-version: 1
+delivery-enabled: false
+reconciliation-enabled: false
+# Use STAGING_RECONCILIATION_TOKEN ou ARCYLESS_RECONCILIATION_TOKEN apenas em modo de reconciliação.
+# Homologação: use /api/staging/delivery no Paper ligado apenas a 127.0.0.1.
+# Essa rota usa exclusivamente STAGING_DELIVERY_TOKEN.
+endpoint: 'https://arcylessnetwork.vercel.app/api/delivery'
+poll-seconds: 30
+# Prefira ARCYLESS_DELIVERY_TOKEN no ambiente do processo.
+delivery-token: ''

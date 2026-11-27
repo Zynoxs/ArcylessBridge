@@ -1,0 +1,6 @@
+name: ArcylessBridge
+version: '1.1.0'
+main: br.com.arcyless.bridge.ArcylessBridge
+api-version: '1.21'
+depend: [LuckPerms]
+softdepend: [AuthMe]
